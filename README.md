@@ -1,5 +1,17 @@
 # viral-content-radar
 
+<a id="top"></a>
+
+![封面：爆款内容 雷达 — Viral Content Radar](assets/cover.png)
+
+> **中文** · 13 个平台热点扫描 → 去重聚类 → 爆点拆解 → 逆向复刻 → 发布效果回填。
+>
+> **English** · Scan 13 platforms across 7 time windows, dedupe and cluster hot topics, deconstruct viral hooks and reverse-engineer remakes — a reusable pipeline from trend discovery to performance feedback.
+
+**中文** · [English](#english)
+
+---
+
 全平台爆款内容监控雷达。把「全网什么在爆、为什么爆、我能不能跟」做成一条可复用流水线：
 
 **环境探测 → 扫描 → 去重聚类 → 打分 → 拆解爆点与受众 → 复刻出品（文案/视频/图片）→ 落盘 → 长期监控 → 发布效果回填**
@@ -34,3 +46,5 @@ MIT
 ## English
 
 **Viral-content radar across 13 platforms** (Bilibili, Douyin, Kuaishou, Weibo, Zhihu, Toutiao, WeChat, Xiaohongshu, Baijiahao, Tieba, Channels, Xigua, Meipian) with 7 time windows. Pipeline: environment probe → scan → dedupe & cluster → score → deconstruct hits & audiences → reverse-engineer remakes (copy/video/image) → persist → long-term monitoring → performance feedback loop.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>

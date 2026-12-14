@@ -1,5 +1,9 @@
 ---
 name: viral-content-radar
+display_name: "爆款内容雷达"
+display_name_en: "Viral Content Radar"
+description_zh: "全平台爆款内容监控雷达，把「全网什么在爆、为什么爆、我能不能跟」做成可复用流水线：环境探测→扫描→去重聚类→打分→拆解爆点与受众→复刻出品（文案/视频/图片）→落盘→长期监控→发布效果回填。覆盖 B站、抖音、快手、微博、知乎、今日头条、西瓜视频、微信公众号、小红书、美篇、百家号、贴吧、微信视频号 13 个平台，支持昨天/一周/两周/一个月/三个月/半年/一年七个时间窗。当用户提到爆款、爆点、热点监控、热点选题、选题荒、不知道拍什么/写什么、蹭热点、爆款拆解、这个为什么火、趋势分析、行业风向、竞品追踪、对标账号、作者追踪、逆向复刻、照这个做一条/拍一条、帮我盯一下这个号、涨粉参考、什么内容值得做时使用。"
+description_en: "A cross-platform viral-content radar and reusable editorial pipeline: environment probe → scan → dedupe & cluster → score → deconstruct hooks and audience → reverse-engineer remakes (copy/video/images) → persist → long-term monitoring → performance feedback. Covers 13 platforms (Bilibili, Douyin, Kuaishou, Weibo, Zhihu, Toutiao, Xigua, WeChat Official Accounts, Xiaohongshu, Meipian, Baijiahao, Tieba, WeChat Channels) and seven time windows (yesterday, week, two weeks, month, quarter, half-year, year). Use when the user asks about viral trends, topic ideas, trend monitoring, competitor/benchmark accounts, why something went viral, content reverse-engineering or what to create next."
 description: 全平台爆款内容监控雷达，把「全网什么在爆、为什么爆、我能不能跟」做成可复用流水线：环境探测→扫描→去重聚类→打分→拆解爆点与受众→复刻出品（文案/视频/图片）→落盘→长期监控→发布效果回填。覆盖 B站、抖音、快手、微博、知乎、今日头条、西瓜视频、微信公众号、小红书、美篇、百家号、贴吧、微信视频号 13 个平台，支持昨天/一周/两周/一个月/三个月/半年/一年七个时间窗。当用户提到爆款、爆点、热点监控、热点选题、选题荒、不知道拍什么/写什么、蹭热点、爆款拆解、这个为什么火、趋势分析、行业风向、竞品追踪、对标账号、作者追踪、逆向复刻、照这个做一条/拍一条、帮我盯一下这个号、涨粉参考、什么内容值得做时使用。
 ---
 
