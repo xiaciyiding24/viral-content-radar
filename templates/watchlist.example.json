@@ -1,0 +1,42 @@
+[
+  {
+    "id": "w001",
+    "type": "author",
+    "platform": "bilibili",
+    "name": "示例UP主",
+    "target": "mid:123456",
+    "channel": "space-page",
+    "cadence": "daily",
+    "alertRules": { "newContent": true, "viewThreshold": 100000, "growthSpike": 3 },
+    "baseline": {
+      "createdAt": "2026-12-11",
+      "sampleSize": 10,
+      "medianView": 42000,
+      "postsPerWeek": 2,
+      "mainTopics": ["AI科普", "职场"],
+      "note": "首扫只建基线，第二天起才做突变判定"
+    },
+    "since": "2026-12-11",
+    "notes": "示例条目，可删除"
+  },
+  {
+    "id": "w002",
+    "type": "keyword",
+    "platform": "douyin",
+    "name": "AI短剧",
+    "target": "AI短剧",
+    "channel": "douyin_search",
+    "cadence": "weekly",
+    "alertRules": { "newContent": false, "viewThreshold": 500000, "growthSpike": 3 },
+    "baseline": {
+      "createdAt": "2026-12-11",
+      "sampleSize": 10,
+      "medianView": 180000,
+      "postsPerWeek": 12,
+      "mainTopics": ["AI短剧", "AI换脸"],
+      "note": "关键词类基线取近 10 条头部作品的中位数"
+    },
+    "since": "2026-12-11",
+    "notes": "关键词趋势监控示例"
+  }
+]
