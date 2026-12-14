@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/viral-content-radar。阅读 SKILL.md 后，用 viral-content-radar 扫描今天的热点，给我 3 个可直接开的选题。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/viral-content-radar.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：纯文本与模板 · 零依赖 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 全平台爆款内容监控雷达。把「全网什么在爆、为什么爆、我能不能跟」做成一条可复用流水线：
 
 **环境探测 → 扫描 → 去重聚类 → 打分 → 拆解爆点与受众 → 复刻出品（文案/视频/图片）→ 落盘 → 长期监控 → 发布效果回填**
