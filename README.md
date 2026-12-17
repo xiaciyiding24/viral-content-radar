@@ -4,9 +4,9 @@
 
 ![封面：爆款内容 雷达 — Viral Content Radar](assets/cover.png)
 
-> **中文** · 13 个平台热点扫描 → 去重聚类 → 爆点拆解 → 逆向复刻 → 发布效果回填。
+> **中文** · 爆款内容雷达：13 个平台 × 7 个时间窗，热点扫描 → 去重聚类 → 爆点拆解 → 逆向复刻 → 效果回填
 >
-> **English** · Scan 13 platforms across 7 time windows, dedupe and cluster hot topics, deconstruct viral hooks and reverse-engineer remakes — a reusable pipeline from trend discovery to performance feedback.
+> **English** · Viral content radar: 13 platforms, 7 time windows — scan, dedupe and cluster, deconstruct hooks, reverse-engineer remakes, feed results back
 
 **中文** · [English](#english)
 
