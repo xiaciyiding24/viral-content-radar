@@ -71,7 +71,7 @@ templates/    # 复刻出品模板
 
 ## License
 
-MIT
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
 ## English
 
 **Viral-content radar across 13 platforms** (Bilibili, Douyin, Kuaishou, Weibo, Zhihu, Toutiao, WeChat, Xiaohongshu, Baijiahao, Tieba, Channels, Xigua, Meipian) with 7 time windows. Pipeline: environment probe → scan → dedupe & cluster → score → deconstruct hits & audiences → reverse-engineer remakes (copy/video/image) → persist → long-term monitoring → performance feedback loop.
